@@ -1,0 +1,13 @@
+{
+  "upstream_repo": "https://github.com/cursor/plugins",
+  "upstream_path": "pstack",
+  "upstream_commit": "ea36ce9a157adb2d05bcf9b7aa757e5c4b259edc",
+  "synced_at_utc": "2026-12-10T02:00:40Z",
+  "counts": {
+    "top_level_skills": 8,
+    "playbooks": 22,
+    "principles": 24,
+    "bundled_auxiliary_skills": 28,
+    "poteto_mode_script_files": 16
+  }
+}
